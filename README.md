@@ -24,7 +24,7 @@ No app to install: any phone with NFC reads the chip and opens a web page. There
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/smart-tablier
+git clone https://github.com/MATHER-IGA/smart-tablier
 cd smart-tablier
 ADMIN_PASS=choose-one SECRET=a-long-random-string \
 ANTHROPIC_API_KEY=sk-ant-... node server.js
