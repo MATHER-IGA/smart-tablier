@@ -1,0 +1,9 @@
+{
+  "name": "smart-tablier",
+  "version": "0.3.0",
+  "description": "Open-source smart school smock: NFC chips open a student's lessons and an AI study assistant.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
